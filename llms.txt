@@ -1,6 +1,6 @@
 # Abhinav Srivastava
 
-> AI Engineer
+> Full Stack & AI Engineer
 
 Site: https://abhinavv72.github.io
 
@@ -18,8 +18,8 @@ Site: https://abhinavv72.github.io
 Jan 2024 - Present
 
 - Built “Ask OQSHA”, a RAG-based enterprise chatbot using Claude that gives plain-language, source-linked answers from approved safety procedures.
-- Developed a multimodal incident-reporting assistant that reads a photo, autofills report fields and routes the draft for human review.
-- Implemented CCTV-based PPE monitoring with a computer-vision model that detects helmet and safety-vest compliance and raises alerts.
+- Developed an incident-reporting assistant that autofills report fields from a photo and routes the draft for human review.
+- Engineered the layer connecting Python AI microservices to the platform through Spring Boot and .NET 8 services, covering authentication, role-based access and result delivery over REST.
 - Built AI agents for legacy-data migration with Google ADK and RAG pipelines, alongside reusable ETL pipelines in C#/.NET, Python and SQL.
 - Built a Training Management platform for 14,000+ users with scheduling, attendance and event-driven notifications.
 - Cut critical API latency from 1300ms to 40ms by optimising schemas, indexing and data access.
