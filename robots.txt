@@ -1,0 +1,11 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /components
+Disallow: /components1
+Disallow: /components2
+Disallow: /components3
+Disallow: /components-mono
+
+Host: https://abhinavv72.github.io
+Sitemap: https://abhinavv72.github.io/sitemap.xml
